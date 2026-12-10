@@ -9,7 +9,6 @@
 ![](https://streak-stats.demolab.com/?user=shreeyakanoji&theme=neon&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=shreeyakanoji&theme=neon&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<img width="845" height="276" alt="image" src="https://github.com/user-attachments/assets/ae566b58-3667-4640-8baa-4ce6263ebbee" />
 
 
 ---
